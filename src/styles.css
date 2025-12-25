@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 15px 40px;
+  background: #9bbcff;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(#eef4ff, #ffffff);
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  color: #555;
+}
+
+.hero button {
+  padding: 12px 30px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 20px;
+}
+
+.feature {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #9bbcff;
+}
+.page {
+  padding: 60px;
+  text-align: center;
+}
+
+/* Login Page */
+.login-container {
+  display: flex;
+  height: 100vh;
+}
+
+.login-left {
+  width: 50%;
+  background: #eaf1ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-left img {
+  width: 80%;
+}
+
+.login-right {
+  width: 50%;
+  padding: 60px;
+  background: #e0e0e0;
+}
+
+.login-right input {
+  display: block;
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.login-btn {
+  background: #3b5ba9;
+  color: white;
+  padding: 10px 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.google-btn,
+.apple-btn {
+  width: 80%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.forgot {
+  cursor: pointer;
+  color: #333;
+}
